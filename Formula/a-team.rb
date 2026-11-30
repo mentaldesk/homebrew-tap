@@ -9,19 +9,19 @@ class ATeam < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.33/a-team-0.3.33-osx-arm64.tar.gz"
-      sha256 "6d1e12eb0fd53562ef1a23362c33bb3064d796322bac5755901e34353a9cec27"
+      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.34/a-team-0.3.34-osx-arm64.tar.gz"
+      sha256 "35e56e8dddf8deb2cfe42e87da4d829044422dc10968fcef887c8e4fda8c0ba4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.33/a-team-0.3.33-linux-x64.tar.gz"
-      sha256 "0bd41f885b3b28350bd99fb073b9af7bf96e8bd0996668722020fed399af2bf9"
+      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.34/a-team-0.3.34-linux-x64.tar.gz"
+      sha256 "4f6a6508279391a645ac946a5dbc43915f5105b24b3f2efc11eb4e79675dea9a"
     end
     on_arm do
-      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.33/a-team-0.3.33-linux-arm64.tar.gz"
-      sha256 "fe2dec948ee16622aed7a8a9a98aa3ef4c25fc63c660d1608c27dc7b0651956b"
+      url "https://github.com/mentaldesk/a-team/releases/download/v0.3.34/a-team-0.3.34-linux-arm64.tar.gz"
+      sha256 "013b454fb9c0552d4580fbbb9ed7032d52d11742f52d00b0b0dedc51a221370d"
     end
   end
 
