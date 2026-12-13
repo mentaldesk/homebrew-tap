@@ -5,19 +5,19 @@ class Tuicode < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.30/tuicode-0.9.30-osx-arm64.tar.gz"
-      sha256 "bd0d0303e7ee3b3980bc3d426c54c2e8e50a8caac2eac2ee67d781b57ca73e81"
+      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.31/tuicode-0.9.31-osx-arm64.tar.gz"
+      sha256 "19ecc62a8c919f565dc08739b24d882e41410f9d108f749933d395a08ef2cab6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.30/tuicode-0.9.30-linux-x64.tar.gz"
-      sha256 "499946dbc9b7a400f65b8498308572bf6008b009c538fb7cf8598fabdf2babc3"
+      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.31/tuicode-0.9.31-linux-x64.tar.gz"
+      sha256 "b60088374c5d3b26f2b75e17acdd4e41733511f76623ff4158ff1f29fd821694"
     end
     on_arm do
-      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.30/tuicode-0.9.30-linux-arm64.tar.gz"
-      sha256 "3ff657ab156fe8fb030e5611e0b8f7e7a447d2bc3d9cfb96cdeb3ec2c29d315e"
+      url "https://github.com/mentaldesk/TuiCode/releases/download/v0.9.31/tuicode-0.9.31-linux-arm64.tar.gz"
+      sha256 "3b0e0c0efc2600362492e1cfc6fc86b03525be1e48482678355b3620ca69b319"
     end
   end
 
